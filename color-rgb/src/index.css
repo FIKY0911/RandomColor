@@ -1,0 +1,84 @@
+:root {
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+  font-family: var(--sans);
+}
+
+.color-rgb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.color-rgb h1 {
+  font-size: 1.75rem;
+  color: #333;
+  margin: 0;
+}
+
+.color-display {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+.color-rgb p {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #333;
+}
+
+.color-rgb p strong {
+  margin-right: 0.5rem;
+}
+
+.color-value {
+  font-family: var(--mono);
+  background: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.color-rgb button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.color-rgb button:hover {
+  background-color: #1d4ed8;
+}
+
+.color-rgb button:active {
+  transform: scale(0.98);
+}
